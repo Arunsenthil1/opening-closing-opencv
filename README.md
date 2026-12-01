@@ -57,9 +57,9 @@ Compare the original, opened, and closed images.
 
 ## Developed By
 
-**Name: Madhan M** 
+**Name: Arun S** 
 
-**Register No:212225040213** 
+**Register No:212224230023** 
 
 
 ## Program
